@@ -31,6 +31,7 @@ public class Course {
         }
         return sum/count;
     }
+
     public Student highestCreditStudent(){
         Student max=null;
         for(int i=1; i<students.length;i++){
